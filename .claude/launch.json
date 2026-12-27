@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "imgcr",
+      "runtimeExecutable": "bun",
+      "runtimeArgs": ["run", "--cwd", "imgcr.sh", "dev", "--port", "5183"],
+      "port": 5183
+    },
+    {
+      "name": "breathe",
+      "runtimeExecutable": "bun",
+      "runtimeArgs": ["run", "--cwd", "breathe.sh", "dev", "--port", "5184"],
+      "port": 5184
+    }
+  ]
+}

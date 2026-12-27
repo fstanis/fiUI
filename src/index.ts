@@ -18,6 +18,9 @@ export type { TabsProps, TabOption } from './components/Tabs';
 export { TextField } from './components/TextField';
 export type { TextFieldProps } from './components/TextField';
 
+export { TextArea } from './components/TextArea';
+export type { TextAreaProps } from './components/TextArea';
+
 export { Stepper } from './components/Stepper';
 export type { StepperProps } from './components/Stepper';
 

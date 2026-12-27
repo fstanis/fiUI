@@ -1,0 +1,31 @@
+.panel {
+  width: min(100%, 480px);
+  display: grid;
+  gap: var(--fi-space-4);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--fi-space-3);
+}
+
+.constrained {
+  height: 100px;
+  resize: none;
+}
+
+.editor {
+  height: 360px;
+  display: flex;
+  flex-direction: column;
+}
+
+.fullHeight {
+  flex: 1;
+  min-height: 0;
+  height: 100%;
+  border: none;
+  border-radius: 0;
+  resize: none;
+}

@@ -1,0 +1,98 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: var(--fi-background);
+}
+
+.window {
+  width: 880px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.brand {
+  color: var(--fi-accent);
+}
+
+.caption {
+  margin-left: auto;
+}
+
+.screen {
+  display: flex;
+  flex-direction: column;
+}
+
+.dropArea {
+  padding: var(--fi-space-8) 24px 0;
+}
+
+.controls {
+  gap: var(--fi-space-8);
+}
+
+.field {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--fi-space-3);
+  color: var(--fi-ink-muted);
+  font-size: var(--fi-font-size-body);
+}
+
+.pushRight {
+  margin-left: auto;
+}
+
+.tableArea {
+  padding: var(--fi-space-2) 24px var(--fi-space-8);
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: var(--fi-space-6);
+}
+
+.footer {
+  border-top: 1px solid var(--fi-border);
+}
+
+.help {
+  padding: var(--fi-space-8) 24px;
+}
+
+.helpInner {
+  max-width: 620px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--fi-space-8);
+}
+
+.helpSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--fi-space-3);
+}
+
+.paragraph {
+  margin: 0;
+  line-height: 1.7;
+}
+
+.faqBlock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--fi-space-5);
+}
+
+.faqItem {
+  line-height: 1.7;
+}
+
+.faqAnswer {
+  color: var(--fi-ink-muted);
+}

@@ -1,0 +1,10 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--fi-background);
+  font-family: var(--fi-font-mono);
+  color: var(--fi-ink);
+}
